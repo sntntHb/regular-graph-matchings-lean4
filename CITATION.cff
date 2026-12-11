@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Regular Graph $k$-Matching Exponential Growth & Petersen 2-Factor in Lean 4 (arXiv:1112.5632)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/regular-graph-matchings-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
