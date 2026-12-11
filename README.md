@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4811](https://img.shields.io/badge/unsolved--science-PR_%234811-brightgreen)](https://github.com/Okidoki9903/unsolved-science/pull/4811)
 [![Verify Lean 4](https://github.com/sntntHb/regular-graph-matchings-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/regular-graph-matchings-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076082.svg)](https://doi.org/10.5281/zenodo.25076082)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) complete resolution of **Shmuel Friedland's Section 6 non-bipartite $k$-matching exponential growth conjecture** (`arXiv:1112.5632`, *Results and open problems in matchings in regular graphs*, `FORM-21220`) in stronger form for all loopless $r$-regular multigraphs $\theta(k, n, r)$ and hence $\omega(k, n, r)$, together with explicit positive non-bipartite monomer-dimer entropy lower bounds addressing **Section 7 Open Problem 1**.
 
